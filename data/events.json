@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "generatedAt": "2026-12-25T18:40:21.299Z",
+  "generatedAt": "2026-12-26T00:46:39.120Z",
   "counts": {
     "hk": {
       "ticketUpcoming": 12,
@@ -29,6 +29,34 @@
   },
   "items": [
     {
+      "id": "tw-22f0db5ebc2b",
+      "region": "tw",
+      "lang": "zh",
+      "category": "ticket",
+      "venue": "台北大巨蛋",
+      "eventDate": "2026-12-26",
+      "eventDateLabel": "12/26",
+      "title": "太妍演唱會台北2027｜12/26會員優先購！拓元售票搶票攻略、大巨蛋票價座位圖",
+      "source": "TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9OMDk3M25ZVkRUX1RHSDBqWTN1SkVQSExWb1BIN2NSeHhMSVNXbzlJMEhHdWliRWJoTFhnOTNDU0JIRXllVk9rYWwxZHd2RUdCQTd1ekZ1V0pvblJralp4Mng3MA?oc=5",
+      "publishedAt": "2026-12-25T23:00:00.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
+      "id": "hk-0103742c172d",
+      "region": "hk",
+      "lang": "zh",
+      "category": "news",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "劉德華演唱會嘉賓超大咖！當年曾抱的小男孩變巨星　約定45年後再同台",
+      "source": "娛樂星聞",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01b3VKQS1YYUg2YkhaaGdUYjluRWV4MUJSX25ITjNSOGhoYWtuMGFtaVRqTnkxbGVOaUxLbWEwN3pnRG01TEtXTy130gFfQVVfeXFMUFhHOTFHSE8xQ3hZemM5azJHMXRyODlZVmI3dHRiZmlyR2RRQ2dKd3lFcUxnaEwwMnlOclREYWQwT0ZfeVBVZXRULVFYSnljYXp5Q0I4UHhDR2hURlhVV0k?oc=5",
+      "publishedAt": "2026-12-25T19:39:33.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
       "id": "tw-c00dfce11f21",
       "region": "tw",
       "lang": "zh",
@@ -40,6 +68,20 @@
       "source": "TVBS新聞",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9zQUlDMzdRWThZRWZjZzVVODZSQjdVeW1mME5TOVppb1ROT0NVQk9keEctVUM0cU4yaHVqbDZDVEw4NllvQllMbjR2WW9PWFFFdzJxTjBSazF4YlNpNFExeGVUcw?oc=5",
       "publishedAt": "2026-12-25T16:26:00.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
+      "id": "tw-48911941dd48",
+      "region": "tw",
+      "lang": "zh",
+      "category": "ticket",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "IU高雄場今12點3管道一起開賣！這5區不能買 拓元限購2張懶人包 | 日韓 | 娛樂",
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42X3Vxc3FwTkEtQWlKaThEV25Bb1pmS3ZSNmFQdzVuR1BJMzR6YmVtSnpoSzJWSjJMcFliTFRId0tLMkk0MzBMajNNaDM?oc=5",
+      "publishedAt": "2026-12-25T16:01:00.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -71,20 +113,6 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "hk-0103742c172d",
-      "region": "hk",
-      "lang": "zh",
-      "category": "news",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "劉德華演唱會嘉賓超大咖！當年曾抱的小男孩變巨星　約定45年後再同台",
-      "source": "娛樂星聞",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE01b3VKQS1YYUg2YkhaaGdUYjluRWV4MUJSX25ITjNSOGhoYWtuMGFtaVRqTnkxbGVOaUxLbWEwN3pnRG01TEtXTy130gFfQVVfeXFMUFhHOTFHSE8xQ3hZemM5azJHMXRyODlZVmI3dHRiZmlyR2RRQ2dKd3lFcUxnaEwwMnlOclREYWQwT0ZfeVBVZXRULVFYSnljYXp5Q0I4UHhDR2hURlhVV0k?oc=5",
-      "publishedAt": "2026-12-25T15:37:09.000Z",
-      "saleStatus": "upcoming"
-    },
-    {
       "id": "hk-455d98dcda80",
       "region": "hk",
       "lang": "zh",
@@ -95,7 +123,7 @@
       "title": "陳奕迅演唱會2026｜頭八場已舉行！下一場12月26日第9場錄製《黑・白・灰》／入場須知一覽",
       "source": "UHK 港生活",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQR2wtcXV5anE0YlVROEtEZUs1TF81d09PMkdaTmJNTW41clZVX1JHN0xOUE9uUFY0dy1wcTdyWXhEYnltSkN3MnhFVXNsY3RDbG5xSE1OZ3FsMEhlekRoRnFZVTNHRXJVX3RaeXVkRlNjZTJUY2hSLWh5R3lZNUNva05hcmpJRzdqMS1jYlBQMkpjZUxudmM1SjVsaHdUQ2dyUmxYamM3MU1HV0MtN2ZWb3F2emViLV9uNzVBYkV0dWx3RVRISXhzQjFMbXBsQ0E4enVBMDBSUUsyT0x4dFdob3EwbEVIQ3gzMTE4UU52cGZObVRLQmZsZ3BnNW8xcEs1NmNLekM2WWVGWFlVX0REX0xXSFNldUp1UHJxY2hoeEl4Ym5zbHd3NjdJVnRydmpKTktnMXUwWS05MllnQWJ5OXp3?oc=5",
-      "publishedAt": "2026-12-25T15:31:40.000Z",
+      "publishedAt": "2026-12-25T15:24:24.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -110,6 +138,20 @@
       "source": "澳門會展經濟報",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9sYWJ0cEVKdWZWa21XSEduX2tQSFlKZGNEX0VnM1JJcldzSEYtUDZPdVVZbW40d0t6cDlJNTZ2ajFudWNjRTVYUU1XQ2tGNGZyZmdKYi1ENlFTOHVp?oc=5",
       "publishedAt": "2026-12-25T13:17:56.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
+      "id": "jp-b004be11933f",
+      "region": "jp",
+      "lang": "zh",
+      "category": "news",
+      "venue": "東京巨蛋",
+      "eventDate": "2027-05-05",
+      "eventDateLabel": "5/5",
+      "title": "討論牆 | ATEEZ 出道7年首登日本東京巨蛋！明年5月加開演唱會 5.5萬席夢想舞台終於實現",
+      "source": "LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1xWFpxRjg1WUUxYVE4Z0kzSUM4WkpSVHlWQjNFanVfZUV0WTB1VERKSndKMFF0aHJRNXZyMGVBdHVEZTRZM0pWcndRdVQzWk1oakZsbjRHM1NzT0FFQl9nRmVkbHc?oc=5",
+      "publishedAt": "2026-12-25T11:38:52.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -138,8 +180,7 @@
       "source": "リアルサウンド",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE11eGEzUVpNc2FqUW5DLTBUZXJhcl91cDRaUUZhUEtPNjl4Y29TUEdMcXltWEhmeldHTGlldTJacS1GUFc2ZEJSNUdjeHR2Rm5iU3pGWklzaldQZ9IBX0FVX3lxTFAtOVNTOUVHREZWclNJaTBMbU0tczhVM0t3Ym1jeS13aXhjdDFoWXZTVmZOWE1qa1BqTkpOeHAyV2VGX3ZrWjFVakZURWIxSXlzQU5YTTk0ZXFreTV3eFV3?oc=5",
       "publishedAt": "2026-12-25T10:12:06.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "布魯諾馬爾斯 (Bruno Mars) 決定在 Ticket Pia 出售他的日本圓頂巡演額外門票 - 先到先得"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-f46229c7c990",
@@ -167,8 +208,7 @@
       "source": "韓スタ！",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBDRnIwakZxczFwNHVURmxfMUFQTGNleUFpaWZPVDRWYVBsaEszbUY3MnJoN2JGWVRRQWJGTHk4SUxKS1RyM2lvZEtn?oc=5",
       "publishedAt": "2026-12-25T08:54:09.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "【专访】我来自AI世界！日本Hana所屬的K-POP女子偶像團體III（Aiai Ai）將於2027年1月在日本舉行首次粉絲見面會 - “許多我們從未想像過的驚喜”"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-dfb01ff3f7ad",
@@ -196,6 +236,20 @@
       "source": "蘋果仁",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2V2RfZ3ExblFrRE8yYks5d0xscjM2OTJCZEl6UVhnUTNSVVB4QTF3QUVEb0E2aHdKbkg5YXVJLWp4c3JNQlc0YnQ3TEQ?oc=5",
       "publishedAt": "2026-12-25T07:03:50.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
+      "id": "hk-dc74d1b28957",
+      "region": "hk",
+      "lang": "zh",
+      "category": "news",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "容祖兒平安夜現身劉德華個唱 視任表演嘉賓最大聖誕禮物 (14:51) - 20261225",
+      "source": "明報 Our Lifestyle",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOTlE0VncyQW9XcUFHSnhhbVJiS3hCWElfb0luWVJOT0oxS2NycVF0RXM0YXdjYVVPVXhYdEFkaUZNUU4wQ18tVmlxWk9NaDM4c1NfSDlDRnN6bHNmNU5pa09pLVd1TDUzUTNkVEQwRmpNZFdIb19ZcFUxck80Y09fRTB5YU5YOUlwcGlydDJLZHJMam1tU1ZkdnRHalpEc2tmQzNmVk9rZmZLOGxNUkRJcU1UQndxQlZodll1U1lRQlNDMGtlOVlnUzcwYUJmdGNQaEU4SWdib2gzbzJuVzNnR28yVWRhZFNBSVU1TG53M1ZZaHdHZU5wM2xiR1RsUUVCdWhPc0c0aGVrWG9UTjlFWmdQTEhmdVVCVEtnUUFTTXFjVWRHajAxQ1FrdVoxaGRQWEpHbnR3U092Z09KNFBGX0tlcG9DS1V6V2VzM0Z6SXdEX2M0Y05IcTQ4NGVGMWhwNDJhNnE5cDJUTmxRUUlLRFN5UTlUOExHSEZSZlpVZ05OZlFCOG12RGdNQ3hlQkpPY0hULW9hY3FadlBKRERsTQ?oc=5",
+      "publishedAt": "2026-12-25T06:51:54.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -238,20 +292,6 @@
       "source": "世界新聞網",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SZEJ6YzJMVUlHMXFFU3QzS3BwdExDbGp2aTBqdEQwM1RhXzBMSmxzSGVRZmJUTzJVVjVwY2ZYaWZVYnY5dXVjYTBIX2JQaHJOeEFVT1VObm1JaGFoUktaSkxR0gFnQVVfeXFMUEV5STVwcVgwVXB3VUdycUNUeEZ2ckotTDluWFpSM2MyQ21yVFh3cXJSWXFYdDJldkZhMzhxRUpjSmtYUEdSX3RMeGtIaFV3TDlIVWJUdVJqcHd1NV9mVHpEUlh2SHhUaw?oc=5",
       "publishedAt": "2026-12-25T06:14:00.000Z",
-      "saleStatus": "upcoming"
-    },
-    {
-      "id": "tw-2e72779a3cec",
-      "region": "tw",
-      "lang": "zh",
-      "category": "ticket",
-      "venue": "台北大巨蛋",
-      "eventDate": "2026-12-25",
-      "eventDateLabel": "12/25",
-      "title": "2027 IU演唱會12/25開搶！臺北大巨蛋、高雄世運開唱時間、票價座位、會員優先購、拓元售票資訊一次看",
-      "source": "今周刊",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeWVIMFVmOF9XVmM1RmVRQ1F2UzZpQWczTFQ1WUplSUdId3d2RHhrQ1ZCYVFiYWVBWTRibnFnNDlKX0tjRUNzSHdwR2FQazRRcEZqc19GUVBld1QzMzdOeklKbXQ5SWMyeDlmaXhJXzlKUU0taENPSm9zeUJQeHVWZQ?oc=5",
-      "publishedAt": "2026-12-25T05:47:18.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -308,8 +348,7 @@
       "source": "サントリーホールディングス",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBVaU5uSFJOdG00ME1MNGpzUkN6bHdNVzdsM0dwMVJqZTJkQ0ZHUkFqT1cyckJEZFNyY0VkNGUxaHFVZnpnSlQ2WkY3eVNmU25xcTBUTUt5QkszSEFOaXdydVlsbGtld194UkZ4NXRoVXZRNHNWOWdoNkdFdw?oc=5",
       "publishedAt": "2026-12-25T05:07:51.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "日本巴赫學院「彌賽亞聖夜」[可在線付費（現場和重播）發行]"
+      "saleStatus": "upcoming"
     },
     {
       "id": "hk-eb3960073ac0",
@@ -368,6 +407,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "jp-c9e2ff1cc6d3",
+      "region": "jp",
+      "lang": "zh",
+      "category": "news",
+      "venue": "台北大巨蛋",
+      "eventDate": "2026-12-26",
+      "eventDateLabel": "12/26",
+      "title": "2026 米津玄師演唱會攻略！12/26、12/27 台北大巨蛋入場時間、周邊、歌單、交通一次看",
+      "source": "蘋果仁",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xalR2MDNtbXF0cER6ZnZOYU5xamt3MVFoQnN3RGs3a3F3YUF5b0JwS1JhX2E4alBJTlVjVTRrd0Q4OFctNkplb283RTc?oc=5",
+      "publishedAt": "2026-12-25T03:01:15.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
       "id": "jp-f92887c14610",
       "region": "jp",
       "lang": "ja",
@@ -410,20 +463,6 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "jp-43d4e2e08209",
-      "region": "jp",
-      "lang": "zh",
-      "category": "news",
-      "venue": "東京巨蛋",
-      "eventDate": "2027-05-05",
-      "eventDateLabel": "5/5",
-      "title": "ATEEZ 出道7年首登日本東京巨蛋！明年5月加開演唱會　5.5萬席夢想舞台終於實現",
-      "source": "KSD 韓星網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE02UC0wbHYxNnBLNjZTZlhkNFNhRVI3WWU2T3oxX3RwN0ItaWVEN3Q5YndBaWxXUWpjTkp6WHg5c1JBWmZCWllORDFIQjRMYXE0Tk9QbVdDSGzSAVdBVV95cUxNak9HclJ1MExqUk9WSUx2cHhLd3RfVFF3R3JTdE1FYnZCRWgzeDE5SGpNRGRnMWV0ZEtYM2YzUTg2S1pHTzVBYi1mZlhrWUVjT0hBVGJqeTQ?oc=5",
-      "publishedAt": "2026-12-25T02:13:00.000Z",
-      "saleStatus": "upcoming"
-    },
-    {
       "id": "kr-43d4e2e08209",
       "region": "kr",
       "lang": "zh",
@@ -449,8 +488,21 @@
       "source": "日本経済新聞",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kUk1fRHpMc2R6RzNXNE5CQmsxeU5SWUhnMmZGRm1JVGxhcm4yYTBjQjZqVVM5M2V5a2JSanNQQmZ5TmF0OFUwd1RDN0dsQVFkbDVWUVhDckR0RFp3Ym8yeFZ6cUNPSTZ4ZkVqXw?oc=5",
       "publishedAt": "2026-12-25T02:00:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "現場表演動員起來，滋賀縣返還門票作為回禮神戶吸引人群來到競技場核心"
+      "saleStatus": "upcoming"
+    },
+    {
+      "id": "hk-9694453cd2ad",
+      "region": "hk",
+      "lang": "zh",
+      "category": "ticket",
+      "venue": "紅館",
+      "eventDate": "2027-12-11",
+      "eventDateLabel": "12/11",
+      "title": "林子祥葉蒨文演唱會2027｜白頭到老Encore紅館四場 門票票價／優先訂票／12月11日公開發售／座位表",
+      "source": "UHK 港生活",
+      "url": "https://news.google.com/rss/articles/CBMi1ARBVV95cUxOczRCZEJyUDBOa1BNSVk5eDVVQWFKTjFSUU5qV1RrWDVOVHVFYTcteVV6WGcwYkxCLTlXT0VJYV9TaEJTMW5pTXpabGd3ek91S3ppbW9jQ05tNVdnb0RSdlhKMmE3OTJEZGFSWHcxSzVSa2FnM0pUR3psYUNpb2pTZ0I3Z05Ubm83aEhPWndqckJxbjVNQ3hTOURHdFhTVFlwaU1jT3E3OFZDRjYwekxmdnZGRUZ3Y2U4NFFPVFF5eEgxV2VqeGJ1NG5LSkVkZ08wcWlja0tNNTJQa2J6N2toNkhOampMejdfT2U0Ykl1VC1yWXBnV3JVeUxWNDFHQ01JTUQ1TFBxaFRqbkQ4OTdOVzQ5YkZ0bW96YWdjaFFtRlVibjhXbHJKeFkzcER4eTl0RV9Lb0t6ejlwdzVDQU83a1g1R1JsU1hGN09uSWd3UXROcC1UcDBsRnBPRUd2akhnM214NW9HZzNrX2JCY09uTzFYczVxQjB3aFFGcUNUZ2pmRGgyVWN1ekZVTXFIVVB2ZHVta0xoWXNzSXZuNW9sUVR5Vk1BLU93a3pWUWtTVEtUMnVud1Y2WkRyX0QyeUZOTC15b3NMQjk4Y1JzRmJ1eWgxcGFBM2Z5MWI4RlNsUFh4VzZuNlJDaE5uOUVsZG9XMFk1UE9pMk9QRksybXV0U1BrS2VUXzlRWURKYjlmaWlFenQ0dlMwUVZGd1YybUpfYllKeDE1X3VYRjh3akxBckkwaVJDc0xxV1lUWkF3cG1wOVhiSVQxREFKNGxzV0pDbnEyUQ?oc=5",
+      "publishedAt": "2026-12-25T01:39:46.000Z",
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-91474ac6163a",
@@ -478,8 +530,7 @@
       "source": "브레이크뉴스",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QbFdHX09XMUFiamRLVFluT3AtV2h1U0d4cTdJWGRhU3g4OFE3OUhKTTFxeHFwaGRaUFNKVmVJRnNSa3c1ZVU5Ng?oc=5",
       "publishedAt": "2026-12-25T00:36:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "YooA首爾亞洲首次個人粉絲見面會門票10分鐘售罄"
+      "saleStatus": "expired"
     },
     {
       "id": "jp-7ef91be411de",
@@ -493,8 +544,7 @@
       "source": "ｄメニューニュース",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLWlJSTdiOUxPMHFSWThscGNqenJDcVlSYTJWSVBzYl9iYi1RNjlsUDE3MlhVT0tMa3VBbFJZejlvMW5QcE94Z2lhZWp6czdVUnpKUmNaSU9ZZGRuVWh4azd6TmYxcERBdG05REhuWWdQcFgwUW5may1MSXFaWnpCYlk2blJsM0RFN0tsc1lDbDF2WVR0WXg4ZtIBlAFBVV95cUxOMWRia3Y1dnRSbFRiOVRhVlRhYzlEbUplMk5YOTZnblVRRmtfTmhMbWNTZk84V0lUdXh3ckZDX0dlZkNhMERZZFZpYXd0bWtqR0dmeVNDZVlZaWJYdExrVmpmakt4SUxjM1FJb0ZsMjQ0SG0xd1IxSWM5OGVDZHdEa1BlRnI0Tlg3OVo1X1NyM2ZBd1JX?oc=5",
       "publishedAt": "2026-12-24T23:52:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "《B.A.P》成員柳英宰將於2027年2月在東京舉辦粉絲見面會！"
+      "saleStatus": "upcoming"
     },
     {
       "id": "jp-3ef253334e8c",
@@ -522,8 +572,7 @@
       "source": "Infoseek",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QZjlTS2t6YWF1QkJhYXp2RllGYklFVFlFTmJ0YVg1RjdMRmVxZ01JdDZRYTBMdTlOR2tYT283OWFGOTNid0dCUDRLN25DSzBVQUszTkJGdkFFemFMbVVXYmVxLVHSAWpBVV95cUxPLXpqNDY2b3d4VkZQTUl3REVJd013bVJoMXBGbDhtOWtyZzAzMllPWnlpUlR1bU5XNlpYUW1SR1EtSF90NTlGd1lsQVNqOHJGS3ZYSUV2bkhncEx3M2l1bnVNa1NsQ1l6ZmFR?oc=5",
       "publishedAt": "2026-12-24T22:59:41.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "AHOF將在日本舉辦首次個人粉絲見面會...2月在東京和大阪舉行4場演出"
+      "saleStatus": "upcoming"
     },
     {
       "id": "jp-4ae8d9244207",
@@ -568,17 +617,17 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "hk-c3ae71fc389a",
+      "id": "hk-1bd025bf275f",
       "region": "hk",
       "lang": "zh",
       "category": "news",
-      "venue": "",
+      "venue": "紅館",
       "eventDate": "",
       "eventDateLabel": "",
-      "title": "五月天《女也2》集齊12位女歌手 A-Lin唱〈後來的我們〉勾童年情",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNS0lnUy1va1hRV3psZnpzVnN5VnhyYlpzMFIyYTZhSWp1eF9lNG1TX3YzeU9wc3RCem80cHZlWUI3Q2c0MVFKS3JIbjNCS2JZc2I0Q2ZMN3FOVEQ5SXpBV2NQNE41MHVFY0hpY2JGa1RKTzNUaDBpa09tcmNVdDRpcGZjRHh6dkNoZ0luWTJLU2FkZm1fR09wVGxEYW5yYUFSOEJMNnJlMmFnWm9ScWxSbVBxTjFGdzJpODY4d21xYzdRbDBSNmI1R1Jkb0kwcHdwclJWcmJxZ0VURkh3UWRFRXdUNU5kSGFweTB5dHJNWkxuUlF4V25xOWRaQ0lZMFBZTHBIOW9LbDFxMDFJU2JZbDJVWGNpR0taVFd3NFh4Vld1X3pUUVlvbHctRHVUekNsbGZVXzU4MlZYTTFDM29SaFNLR2hqRXNFaXp1djB4Smo1RlpGU0EyYWxOckd5aDc1R19oNE5vYi1RXzlSMkVLLWpqZkF0NnM?oc=5",
-      "publishedAt": "2026-12-24T12:15:38.000Z",
+      "title": "東張西望｜劉德華紅館騷第5場請謝霆鋒壓軸登場！相隔27年再同台合唱《孤星淚》 華仔憶曾抱小時候霆鋒- 東張+",
+      "source": "myTV SUPER",
+      "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxPdHBNQ0t1NWY4b0ZzSWNTMUJrVzd2SFBJXzRDeDJaX3EwTlN4X0tnVTc3bmxyMmRkN2pqeEp2MXlqVkZfelFIRFlHZFV1cmxONUR5WFB4cGZEYXY4UW52QmtvVUtpUkFwVVFLMlpVT3pLdC1Oa0FCcnVxSXVBamFxTGpBcWh2MU16QUJ6cVUwQXV2Um5qYlhkeHZ4cDBvSnZrR1g1Tkk4SWFXeWplZ3BJdWNjNEhCR1JnUWVtRVhmQ0lZazYyNjJ4WEN0VnhvQ01sZE9nUXFOS2R1S25KTTZMQXItekNYWlV4cGJlM3RsMm5UN1NETFp1U09aS0hqamQtSmJUdEw3bGhFMVNoZk1rTUdfczlOMlFfcmNXdFN5Q1ppclVZeF9TbGwwVzFMMTA3cS0tNVFmb05BOHM5cF80NTAtbzZ2eDBBc1BVYWU1YUlwS1l5Qnc4NEp4RDVKZjhGYlhGZThoQUNBZ2VqcGFTU20yRjlEQTg2M0czdjA2TGY2cnVCRGNlRC0xSEd6WnpBVjkwRktPc0FnNXdJSUFMTk4taDJNTEM3ZnZZaEhZQVBWZFVQOVdCUDNkR2NkWlMwR3hibnhMc19ONHlmeWRaV0FTR1hmb1FhcGhVbzNYTE1sVjNjQnlFU0NUclFfM2thZGctZHpuTXdRczZkYl90TFhxejJCUGpIZ2tVTkx1Z1ZvdHU2b1Y1RkFGR2l1UDNKVEhRU01BaWRqNFRNR1hiak9KVDUtSkJuNmhGRGpqcU9tUEF6WTZjanpoalhMcTRvNWpGSjM1OFVCcG9UdmRleG5iempjYWRXZV9JYkd6Zm11RE5sMUlseWFoOG1yZ0pRU19PNEhucVEzdG01QVBNV1N6NktmRml2bGFLOQ?oc=5",
+      "publishedAt": "2026-12-24T13:54:52.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -610,20 +659,6 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "hk-2d412f05ea0a",
-      "region": "hk",
-      "lang": "zh",
-      "category": "news",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "Twins演唱會｜謝霆鋒低調探班 被抽水叫「謝董」笑回：董你個頭",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQampkZ2lHM2Y3QVJnNXlSTkVYbTJSS1pyazBWbHVORVlpYXJFamNkVHBubElRclVFemZEVnZmMllKWXczZTdVOG9idzZ2V0NWczNwLU0ydHc1aHQwODRmQ3FBVjdHcFVLYWRQaGpwNWpCaW5oLTJ3X0FZajl3ZG9mWnZONE5oR2s1THNNVVkyTVhzdjdmaDJzaWVRd21teDMzWmRHV1Itc3dPbDJrYWlRRG5aX1p4VGZ4M0hld2owaWpzUjRGNUx0ZndCVnNUb3JrSVN5TV9rQXJtaTNHNmpneHhNOHctb2F1MFdMWjJfQmswdk1OR25zS3JPY0hFaGlZNlNnQVplMnN6V1YtZ3JQY3Jac0pwSE9wMjVlUmlqN1BHRURCeEkwTVlBRzBQTWJzUHZFcjJpdEJIMGpILUZxWC03aFA0dm15dzJwOGRBeGlBbTVadDI1QTFOR19fYldaMVduNDdjTVdUMnpkVWdvUlBlN2d2NWsxSEtsRW5pcmcwNUVFY19GaHhfcw?oc=5",
-      "publishedAt": "2026-12-24T11:30:14.000Z",
-      "saleStatus": "upcoming"
-    },
-    {
       "id": "jp-61a46b88d0a3",
       "region": "jp",
       "lang": "ja",
@@ -635,8 +670,7 @@
       "source": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MRU1QYXlET1hQU1czSnlvTzVSY25UemhSTnBLLWUzclpDSHBQcDVPOEdsazBZY2RLODNlcURSeERnZktMNWt6S1QtRkExMFVwUWl0aHZmN09LS25XMHVzN1pfZEVPU3pBZXd2UVVvRGdidklKS1kxa04wVEZqUVE?oc=5",
       "publishedAt": "2026-12-24T10:13:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "由於未經授權存取電子客票服務「LivePocket」（行動手錶），約 1,040 萬個電子郵件地址可能會被洩露"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-67c6826fc4c9",
@@ -835,6 +869,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "tw-02e1e5778045",
+      "region": "tw",
+      "lang": "zh",
+      "category": "event",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "「暗黑版李珠珢」煉乳合體采瑟2027登台！見面會大尺度亮點公開",
+      "source": "www.wownews.tw",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02QmRDZGlqaVM5LWgzc1V4emlCT2psVGItbzhPRjZmS3R5RTJqNmJKdG00TW1rRFNscTVKWVNpYkFpOWkyVGNvUjF3LVlPX1pneGg0am5hWW1ubloyQnpPdjZB?oc=5",
+      "publishedAt": "2026-12-24T01:50:00.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
       "id": "tw-4f5a9ab14528",
       "region": "tw",
       "lang": "zh",
@@ -860,21 +908,6 @@
       "source": "AFPBB News",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TRmVtZEtHMGlwSG0yV0hVUGlOYU9fc3gyekZESTNacWdpRWZGbTBoc2g0ZExrS0NjbUJKbVZJbjlvdWlOVjJVeERUWW5tM2xMb1HSAVRBVV95cUxQdEl4cEh1Y1k5VEV6UktHXzZLWjFfc1Ficy04NDhOV2ZtSGdtbEZfczVZRmVaeWZZUHhRa1ItV0hfcUJDUzFyaTczOUNaY0VlYmFnYm0?oc=5",
       "publishedAt": "2026-12-23T23:12:46.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "韓國演員李帝勳情人節來日本...大阪和東京粉絲見面會"
-    },
-    {
-      "id": "tw-85f3fcd6952c",
-      "region": "tw",
-      "lang": "zh",
-      "category": "ticket",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "2027時代櫻花季搶票就是今天！卡司、座位圖懶人包：MISAMO、盧廣仲黃金陣容別錯過",
-      "source": "Harper's BAZAAR",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd3cyNXNSelFZUjlpYXNjSkw0MTB4cWVQeWZmbkktWkV2bzNnNUs4bi1LOGFyMzBOdEh1THpxVG1ORTFJbm02cGhmTkVyclEtZVdOaGhwX1c3UnR0MXZJSFNVMDFBWm1JamZhejRrTWZ5Y2w4ZkRTdE5TSl9ELVVTUXpxbmJpbzUzZjUyQjNrY1lOQ1I3MHNTSWpjdVMtb2tGWV9sS3RJVlNuSFhk?oc=5",
-      "publishedAt": "2026-12-23T21:36:34.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -903,8 +936,7 @@
       "source": "韓スタ！",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9jZnc1SzJaM2tpZ1NRUjVLWk5PYjM2RV9CdnFVNUdUR2dKOVk1RlpBUG5XM2liZllMRDBtQ3U1NFJtWlhkSVFEaEFR?oc=5",
       "publishedAt": "2026-12-23T11:15:58.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "人氣 K-POP 帥哥偶像組合 TOMORROW X TOGETHER 在東京開設第五次世界巡迴快閃店"
+      "saleStatus": "upcoming"
     },
     {
       "id": "jp-e11f6af9d6d2",
@@ -932,8 +964,7 @@
       "source": "스포탈코리아",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBRZk5MN3dHTEpCRmw2cXdnUDBqSmt1cHg1UV9rTEtSZXpsTFZDUENwMTFHQzM4cUFTSjczbGZQc2JzTmt4ejJ5RzhWZUVCSWtEd1ZUZmVERUQ0eVpMbWE0UjNtMEgtSDc2OTl4aHFB?oc=5",
       "publishedAt": "2026-12-23T08:45:58.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "OH MY GIRL成員Youa出道後在首爾、台北、東京舉辦首次亞洲個人粉絲見面會「FROM YOOA, TO YOOA」。"
+      "saleStatus": "upcoming"
     },
     {
       "id": "hk-c4da15774d0c",
@@ -975,8 +1006,7 @@
       "source": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84WF9tNU0xUnBKYjRFNVZrVTljNXNLREJjQVl0Z2FBV1ZSbXZCaV8yMGRmVERrY3RUT0taSGZHSzlqQVZfZ2IxRDhaMlZrWkFSQjNmek9fZUVHcFlSU2NxNl9nSnJmMlJwOVJHWHZfUEdqeTAxNmZ5MG1DMzVualk?oc=5",
       "publishedAt": "2026-12-23T05:57:13.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "大久保佳代子「我想和人們交談！」對人工智慧處理即時門票感到沮喪並情緒激動（日刊體育）"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-575d7bf4fd1c",
@@ -1021,19 +1051,18 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "jp-4bb389ec8376",
+      "id": "jp-55b850fd80d7",
       "region": "jp",
       "lang": "ja",
       "category": "ticket",
       "venue": "",
       "eventDate": "",
       "eventDateLabel": "",
-      "title": "BRAHMAN×ELLEGARDEN、年末に2マンライブ急きょ開催 サプライズ発表&チケット代2980円にファン驚き",
-      "source": "オリコンニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NT1gtT1V1SjhSQWJqMGdtRHhXOGg2N0RLZnlvc0gtVVZiWDkzWW45ZDdHdElmbktXWElkaVFMZERLV2E5LVByVzc0d09zQXVYRFYtc0h3?oc=5",
+      "title": "BRAHMAN×ELLEGARDEN、年末に2マンライブ急きょ開催 サプライズ発表＆チケット代2980円にファン驚き",
+      "source": "山陽新聞",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVXZmZWhNRExTbTFrMnIxX2hjR3JjOTNBV0ZsN2U0a3lYUHFqU21UTnNFY01FWWh0RFItUlg1SlkxVkdsSVpiS3hvd0M3am8tbk1NeUU2QzE5NWx2dFVTcEYxSXl1N2xKZTlyVmlOaGdLLVl5NDNINm5WQTA4TnU1dkU3WktQUQ?oc=5",
       "publishedAt": "2026-12-23T02:50:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "BRAHMAN×ELLEGARDEN年底將舉辦兩人演唱會，驚喜公佈＆粉絲驚訝票價2,980日元"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-c5b2d798b36c",
@@ -1089,8 +1118,7 @@
       "source": "Scketto",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBsQzcxZVg0WjZDVTVTZXJnQ3FCSmZrSEZQaXNQZk1Ja2VMSXZoSnFxQWpyNVkwZ1YyMXZhRVpuU3JKWm9SRnRFR0RrWklTdw?oc=5",
       "publishedAt": "2026-12-22T16:04:34.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "BTS Live 國立競技場 7 場公演、札幌 2 場公演 門票時間表/價格和東京巨蛋影片發布摘要"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-1e1c49f5b86a",
@@ -1205,21 +1233,6 @@
       "saleStatus": "upcoming"
     },
     {
-      "id": "jp-f2fd54be1e41",
-      "region": "jp",
-      "lang": "ja",
-      "category": "news",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "映画『お姉ちゃんの翠くん』男子会公開記念ライブビューイング舞台挨拶 開催のお知らせ",
-      "source": "松竹株式会社",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80dXhfaU5wNHdjWC1PSHhNaHZzU1NtX25YSW9od0VlVVdHZDNwaHVuVnRVVkdBV1pwb0lIUk1zbU9YTUZ6dldhUEwzY1hsZ3pHNTd0bElqNk1tdElPeVNOd0RSZ1QwNTVSSnM4aVVxQnR0QQ?oc=5",
-      "publishedAt": "2026-12-22T08:00:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "電影《禦姐的綠君》上映紀念現場觀影舞台問候的通知"
-    },
-    {
       "id": "tw-0e0419315025",
       "region": "tw",
       "lang": "zh",
@@ -1259,8 +1272,7 @@
       "source": "일간스포츠",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nQ0lLU21Dd2pfcTBqZjFteC1VeHNTUnhwTU16OGtJV3VDNHliVWs5SzBZX1NZQnVnMUxjSy01ZWtUdHM1RlYxbFAxaWt5T1dwSlpNZzVkUkoxaDg?oc=5",
       "publishedAt": "2026-12-22T05:33:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "Unite明年2月在日本舉辦首場個人演唱會…韓票23日開賣"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-7783f1a7884a",
@@ -1274,8 +1286,7 @@
       "source": "bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1TOUY4eV9Ub0prd3JoM3AwV0pZeU1oRkJpY1hFaElZVUdrRUtEaWlqZjV1STV5VFNXNTNIYk55aTFpZFNTS1A5c1BkQzAxZV9BRGp1TzFETUd1bEJpVFZFOXlyTk8?oc=5",
       "publishedAt": "2026-12-22T04:53:51.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Kickflip 首爾所有個人表演預購全數售罄"
+      "saleStatus": "expired"
     },
     {
       "id": "jp-fd1906b98294",
@@ -1289,8 +1300,7 @@
       "source": "株式会社チケットプラス",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9XS3BocXNFQktLSkJSUEJXR19HR3VhUzBBTFg0OFRZRTlaYU5NU2kxcndHWncyaXVKMmVMek9OUmhlLXpOZnNVMU02RmZvZGtWcTZj?oc=5",
       "publishedAt": "2026-12-22T02:31:37.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "官方Hige Dandism首次圓頂巡演即將舉行！粉絲俱樂部會員事前登入開始！"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-0e9b2cc7674c",
@@ -1304,8 +1314,7 @@
       "source": "entersia.net",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HR2dZOG8zS3o3NUlMbUwyLVJsOVVDU25XZ0gtOWJGaXhIa1BVa2NMTUxobGZyV0lTN1hhUHdSM1dEYVd4d3RGLXNBN2xjRzNlLWtZ?oc=5",
       "publishedAt": "2026-12-22T01:20:52.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Kickflip首場巡演首爾演唱會僅透過粉絲俱樂部預售，3場演唱會全數售罄"
+      "saleStatus": "expired"
     },
     {
       "id": "hk-5a5d5f548e52",
@@ -1333,8 +1342,7 @@
       "source": "비즈월드",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsOFJKUVNnd2Rtang2d1VxYml1MHlTR05oaGpGZFh5XzZNNkVLQnVsSTU5SDM5TkxWNGJ4alNXVmhzczVyZS0wVUJtWTd3TGtYdllNeDRFZU9WbFhaWVZqWTh6QXRtaU92UjlN?oc=5",
       "publishedAt": "2026-12-22T00:23:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "新羅免稅店選定演員金南佶為「全球傳播典範」…粉絲見面會之前的成功故事"
+      "saleStatus": "upcoming"
     },
     {
       "id": "jp-186de09025a0",
@@ -1348,21 +1356,20 @@
       "source": "Yahoo!ニュース",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RV0ZZWU1LNGdydm5nSjFBczBScHNZMVk3LTN3MFA4ZTYyS0Nhdy10Z0JPRDBlRjY3WkhXZ3E0dU8xREMyaVE5ZDBDRF9MaGF1Mm5hdkZZbkU5c2o3UDdGTEhtTDdKeThaMy1tZ2JjVlo3aE9FcURfY1BNVGtRVTQ?oc=5",
       "publishedAt": "2026-12-21T21:00:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "人工智慧也助長了價格上漲：熱門現場門票萬日圓時代的幕後故事（日經BOOK Plus）"
+      "saleStatus": "upcoming"
     },
     {
-      "id": "hk-e5c509301b00",
-      "region": "hk",
-      "lang": "zh",
-      "category": "ticket",
-      "venue": "澳門綜藝館",
+      "id": "kr-b54dc6fa4169",
+      "region": "kr",
+      "lang": "ko",
+      "category": "event",
+      "venue": "",
       "eventDate": "",
       "eventDateLabel": "",
-      "title": "劉浩龍演唱會2027澳門｜門票優先/公售攻略＋購票連結＋座位表",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxOQlF6dDRvSFlvbDJMWG9EUmdvUlZURTB5eUdaUEFVdk5LNjVhTjZ4WkFZOV9NYmR6VEJRQS1jcV9jYzBuSi1zTEM4bW9XZmE1UF9NcDJUZHM0R3ZwWHVKS1dycnFndnNRREF3dVVxbFV5SUhZTnBNMzRBQXE0clhfUUhpYU9RSWNLdUk3SndCYThTMDd4WWNxMFJQYXRPU0NGTklkRWw2QlQ1cDFFUWtqWEFOSnhXLTVkamNYWVY5Uk4yaFk1S0dVdTNPV0lNY2ZyZjhzcGdCUVdibW1vUnZ6WUtxcmpqSWpFLWN4RE9OTGloTHNILXF0UngtMnBaM1Y2MzRqSzNFT2pOYVdxNEM0R2xmM1ZWSElXZVhpblh6NXIwd1NpeFhNRkRobWVpUXU3X05oZlRlNm4yWm5xblU2NzhWV3pORHM3LUxJTlVJZFY4SEZiaVlTMDVhN1ZTZG1aSG5URmJNRXVRbEwzRUJxbTRJb1VwSVJ5MHNNQlN0bTcwcVBza2IwQg?oc=5",
-      "publishedAt": "2026-12-21T13:20:32.000Z",
+      "title": "이제훈, 데뷔 20주년 팬미팅 투어 마무리, 국내외 12개 도시 개최",
+      "source": "https://www.frame-less.co.kr/",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSkcwRFY0Zk13aXJXT0NZbEt2V3d3OU8zRG5ic2t1am9UUFA4SXVLNTAtdXl6aTJsMXJwa2hBX05mampfbzlRUGR6YWNmNzNWbmxvT0czWC13bkxoUkUzd0pOTU1xWFlIY0ZlSXZB?oc=5",
+      "publishedAt": "2026-12-21T16:35:52.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -1391,8 +1398,7 @@
       "source": "톱스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0yNkI2bnhKMjZ5LUg0QnpwMWlTVm9RTUkxYl85M0MzTkVxOXF1aXpRUHlMaG5uNUV3SkZMUVFUdlByRnh1Y0FsUmFsLWwwSmRINVkwcDQxa005dmk3QkZWZUlvbUN3dGE1TlZtYzR1NTVRdw?oc=5",
       "publishedAt": "2026-12-21T09:35:58.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "卞佑錫粉絲見面會取消的問題什麼時候能解決？"
+      "saleStatus": "upcoming"
     },
     {
       "id": "hk-d8ae0b65d139",
@@ -1423,6 +1429,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "tw-b2faa3bd0134",
+      "region": "tw",
+      "lang": "zh",
+      "category": "ticket",
+      "venue": "高雄世運/巨蛋",
+      "eventDate": "2026-12-25",
+      "eventDateLabel": "12/25",
+      "title": "IU高雄世運售票懶人包！12/25拓元4階段開賣 票價、座位圖一次看 | 日韓 | 娛樂",
+      "source": "NOWnews今日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBtdEpPcUVBWng5RHpuNHZ4NlpWNndjRTZjR0lFaC1IYlEtYVE5aWE5MG9lSjh1ZDB1aDdYaHl3Z3dNSC0wYjVmdHV6cXI?oc=5",
+      "publishedAt": "2026-12-21T07:28:01.000Z",
+      "saleStatus": "expired"
+    },
+    {
       "id": "jp-d2dcee40657f",
       "region": "jp",
       "lang": "ja",
@@ -1434,8 +1454,7 @@
       "source": "千葉テレビ放送株式会社",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXRy1VcEo4Q2FrZDFReURPNkVqbnVpMVV6RU5rbDB2TzFFWHRIbXE2bnpkejdFRHljckdkNWNHZ2J4NVZlRmxCQ0l5aUpuZ0lNMFdqa09UNGp3RWZLS3RZ?oc=5",
       "publishedAt": "2026-12-21T06:11:27.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "[官方報導] 演員李鍾碩在東京、大阪成功舉辦特別粉絲見面會！與粉絲共度溫馨時光"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-be397572299d",
@@ -1463,8 +1482,7 @@
       "source": "PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0M0Z4dVRpeGZ1WDB5bDFCa0k4d1F6UnZ5QlE1dUNhTEJ4bS1heEpmNUt6RWp3U3ExMjBleGFtZmV3MFRMZkwwY25Hd2stblRGRFZURE9pRUY5R0dGbExORUVXeThFcVF1VEtJ?oc=5",
       "publishedAt": "2026-12-21T01:30:45.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "今濑恢复活动后首次个人live！ 「imase LIVE 2027 「Honne」」將於2027年3月22日（週一·假日）18:00～在「ABEMA PPV」上直播！ PPV 购票者专属奖励视频"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-cc044b0329d7",
@@ -1478,8 +1496,7 @@
       "source": "주간조선",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOTEdPQlhURE8tRmxzdW9iTE9Bb25MeGZCM2Z2emRnd2JFVWpqYV81NzdSa3lmZnBMSFhVYkl2TXJVc0FlWjY4U1JNOFJMcmtWTEpBcnJWUGZBN040SUFZcDVYaVBIYUdFcms4?oc=5",
       "publishedAt": "2026-12-21T00:41:58.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "演員粉絲見面會爆發打架…第一排觀眾跑出來揮舞應援物品"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-5d1ffd86c934",
@@ -1493,8 +1510,7 @@
       "source": "CatchNews",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pY0VpSnJMaHVBb3VQZ1dfX3V6TFh1UndDNTVwVU4zRFFSLW5rWlEtTlJnSHRpbjdkMWo0MjdUbTVLMDB6ZS1UNVJuWUVKenpwZU9FWXpTU1cycVpHOEVtTlpzMHowMWdHdnZv0gFvQVVfeXFMTzVkWE9Pc0FjOWE3T1BRT1lqZVJUalB0aV9NT1dqck85cEdNMUhpdGlvaTJ2VHNZSXUwYlBFNWwyaDZrRDJXOVVFLVhETlV1QU1VcUtxcllnanNjTS1Hc180YmpDTzZsaEZoaXdFXzZV?oc=5",
       "publishedAt": "2026-12-20T23:46:51.000Z",
-      "saleStatus": "expired",
-      "titleZh": "「堅實的『全球粉絲群』，在大阪和東京等地舉行的粉絲見面會門票全部售罄。」新羅的宣傳模特兒是「演員金南佶」"
+      "saleStatus": "expired"
     },
     {
       "id": "kr-9dee7029ee2d",
@@ -1522,36 +1538,6 @@
       "source": "bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZT25QLUs1WEd5NW5HRjZ3V1FLTXBoMkRSQWR2YWpjSHo0b0lid20yanc0aW4tUEhCci1VYWZRc0NaOVMtOG9Uc0NwaTN2SmwwbkJtSFhUQUw3ajNxaUF2VzBzcXg?oc=5",
       "publishedAt": "2026-12-20T22:45:58.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "徐仁國時隔兩年國內粉絲見面會圓滿結束"
-    },
-    {
-      "id": "kr-f60ecd0e2030",
-      "region": "kr",
-      "lang": "ko",
-      "category": "event",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "男 배우 팬미팅서 난투극…\"진심으로 사과\" 소속사 고개 숙였다",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBuZnpGVWcxWHc3NFhnd0pNTzJUUVc5QnI5ZHJDQ0VnVlFpQ1RWSGRBRkVyajNudXdNR1lHX09OZDF0Mnp3VE5zZVRicDZYbFBET2NXUDNGcWhyQQ?oc=5",
-      "publishedAt": "2026-12-20T22:21:11.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "男演員在粉絲見面會上打架……經紀公司低下了頭，「真誠地道歉」。"
-    },
-    {
-      "id": "tw-f657a64b663e",
-      "region": "tw",
-      "lang": "zh",
-      "category": "event",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "聖誕佳音報Love options 韓啦啦隊金寶美擔任一日店長美翻六藝市集",
-      "source": "中華時報電子報",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBjVk0zT1ZISUFMa05RRlM4WGdxM0wzTjdRVWg0WGNHQm5mNnU3emt3OUVvZEZHNjMzSGs1YUVHLV9fVTBuWGluOHZjdm5EWEdOSllTSmd1OA?oc=5",
-      "publishedAt": "2026-12-20T16:00:00.000Z",
       "saleStatus": "upcoming"
     },
     {
@@ -1569,6 +1555,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "hk-100e3dcd03c7",
+      "region": "hk",
+      "lang": "zh",
+      "category": "ticket",
+      "venue": "啟德體育園",
+      "eventDate": "2026-12-20",
+      "eventDateLabel": "12/20",
+      "title": "張杰演唱會2026｜今晚啟德主場館生日場開唱！下午5時入場／票價／座位表一覽",
+      "source": "UHK 港生活",
+      "url": "https://news.google.com/rss/articles/CBMitARBVV95cUxQLUI0OTlqZ2NwTW5oOVlNaEgwQnUybGs4d3VMdlJnSE1NMHlsaEhtQkFmWXp6NlZkTjl4ZXN6Ujl2NzNvUDVtSi1oN1FmSlNPZnBUcHJFMTFHYzBXVnVjRnJpbHl6UVNNYS02WmRQeEk4dkFBTHBROS1HT3lLaVJCVXZTOE5WU1k5Q09QUVVLOUtldnlKeFhJMklmM2MwaU55aVpHQXRwY3dXZXRUdFNqWWlUWXQxaHY2LU9WUHJ4TUt2ZEdyWklQb2JfYUFrV1ZBUzJoU3Y4aW1PUnRRZmJSa2lCblVnZHZJRGJoWDR1VzJ1Z1ZmTFRKaElyUkd5dVpFZzUwVzhoaEpyUnpZX3F0RFZ0SUtSQXFvc0l0eTFVbVdSaDJRODhYbnhRM3poQ1BuWGwxWF8wdFpPb2pqaDFiZXhTYXE4WDZ1WVY4d3BIRktDazFHSXB4LXVWLWRCNkkxNmpHSXZDRmI1eElTd0dWU1A5OG03MDhkaURtT2tDRDRxZjM2TDhsUzJpM0d0bUhlUnV3U0lDVVRfenIyek9IRzllWmpCZkxGaF9ndHVhbURRdG54bExKdUN4ZWxBdVhlajZuUGNiM2hBUGNJV3RIUUtDX21qanY3WWxOM0k3YXdTYXR5TnoyVnlUd19JZHd2enNRODN6Z1R4LUwweTJTaUEzUnQ2bTNHSWZ1Z3lRcUxLMXl3SWpYNlplek94cUppRi1xTWU3VHowUGZIVzVYQUpUWm0?oc=5",
+      "publishedAt": "2026-12-20T08:00:00.000Z",
+      "saleStatus": "expired"
+    },
+    {
       "id": "kr-6fd219d67848",
       "region": "kr",
       "lang": "zh",
@@ -1583,6 +1583,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "kr-908c73fcca5c",
+      "region": "kr",
+      "lang": "zh",
+      "category": "news",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "38位韓國樂壇專家票選2026最佳歌手！BTS奪冠、ATEEZ第二名，BIGBANG也上榜",
+      "source": "KSD 韓星網",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tVXdTanhTM1hoRFQxeGtYUkxUdnpubnVYNGN1TjZzc2lCcnpzX0dnQ1lLd3RZcXk0V01oSm54cG9oQ0hGTWpBWktVTW1hLUNnaWl5RGpxTUbSAVdBVV95cUxQY3hKa0hHeHg5OVhaQ0dQTzF3bDd6MXBPSWVSUWZhNUZOQ29uU0JQZHpNT0xSTTJXTWdmLUY3UWt1Z3NQUENybkxVZ2dRTEdFWlFHejZreEU?oc=5",
+      "publishedAt": "2026-12-19T02:00:00.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
       "id": "jp-f3f6836459b2",
       "region": "jp",
       "lang": "ja",
@@ -1594,23 +1608,7 @@
       "source": "キャラグー",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FM01oQi0yU3Rad3JnRmhnb243dlZXcWd4T1JxeWItcUdFLTFjc3V2MXV1R01qc25YOGNSOFp2MkRyMjZycmxjVVBLa08tM0tXbFpCdERRUVdTZw?oc=5",
       "publishedAt": "2026-12-18T23:10:38.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "愛生活！虹崎學園學園區偶像部快閃店「NIJIGAKU UNIT♪POP UP STORE」| Love Live合作活動期間、地點、商品"
-    },
-    {
-      "id": "kr-8d5e8059299a",
-      "region": "kr",
-      "lang": "ko",
-      "category": "ticket",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "이채연, 첫 단독 콘서트 ‘LEVITATE’ 일반 예매 오픈",
-      "source": "스포츠경향",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91VWxULXJ3MjdKUktFa0NRdlEzVDcwd1JzRW1HMTdKbUNnbjNJWl9MWEZ5TXFxN0JTZXNaZWxKMUVSZ2xSSTdWS2RXRWhSZU5WZ1FUOFNZWlFVVThFVVHSAWNBVV95cUxNamh1MDY3QndIdnVhWXpLRnVLaXVJNnI5VVBxWXZhOHZrNXBmXzdNby1RY253UHBVWUlxSFEtV0UwRVZfTWJIRklBY09BYXRycExBdUZnUGQ0U1oxZjR4VHlqUHM?oc=5",
-      "publishedAt": "2026-12-18T08:10:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "李彩妍首次個人演唱會「LEVITATE」普通票開始販售"
+      "saleStatus": "upcoming"
     },
     {
       "id": "tw-b856135e446c",
@@ -1627,20 +1625,6 @@
       "saleStatus": "expired"
     },
     {
-      "id": "tw-e3112942be19",
-      "region": "tw",
-      "lang": "zh",
-      "category": "ticket",
-      "venue": "台北小巨蛋",
-      "eventDate": "2026-12-18",
-      "eventDateLabel": "12/18",
-      "title": "泰民台北小巨蛋首度個人開唱！票價800至6980元，12/18寬宏全面開賣！",
-      "source": "JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SdVlPb3djVUxycVE4SGFYbGItS2s2MkV4encyOUVzM2NyQ3Via0FnR1dGUDExS3JTblFUaW5mV0tBampLSExEQmRnSDc?oc=5",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "saleStatus": "expired"
-    },
-    {
       "id": "jp-a1845131e2f6",
       "region": "jp",
       "lang": "ja",
@@ -1652,8 +1636,7 @@
       "source": "ニコニコニュース",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50U2tfVGgzeFQxQ1JIUFZuT2RjLUNzZEZZQWhzdGNvbERWeG5MOFJfaVo1dC1SQVM4Zk05Zk0tZEV1SXNCZUtfcElwdGdLd0JfNjJDcg?oc=5",
       "publishedAt": "2026-12-18T05:51:30.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "韓國演員吳昌石在日本首次舉辦個人粉絲見面會！ [吳昌碩第一次粉絲見面會"
+      "saleStatus": "upcoming"
     },
     {
       "id": "hk-5332a771c4c9",
@@ -1684,6 +1667,20 @@
       "saleStatus": "upcoming"
     },
     {
+      "id": "kr-c36f847c958a",
+      "region": "kr",
+      "lang": "ko",
+      "category": "ticket",
+      "venue": "",
+      "eventDate": "",
+      "eventDateLabel": "",
+      "title": "이채연, 솔로 데뷔 후 첫 단독 콘서트 'LEVITATE' 일반 예매 시작",
+      "source": "싱글리스트",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96a0EtZVg5S1VmMUtvM3Y0aFVlaW5wX2dQUTIwXy1YV3Y5X0JZSVdiWHNiZm9GeS1aQ2ZTR3lVRjJnX3BsakFfOTlNSHFYblpfdDNKQUFSdmdPNEJNTDNVaHpOWEZMZw?oc=5",
+      "publishedAt": "2026-12-17T23:10:43.000Z",
+      "saleStatus": "upcoming"
+    },
+    {
       "id": "jp-1a6ee53e24f0",
       "region": "jp",
       "lang": "ja",
@@ -1695,8 +1692,7 @@
       "source": "TRILL",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81empxVThVVmpnMnduWWswLW83SUxJVTkweDhvQ1FnWVRIUFNZTnJCU0YxZ2NVVVNDcDlTamNaOUYxUGNZSk9GOXlVeUZ5Yms?oc=5",
       "publishedAt": "2026-12-17T18:35:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "《美麗新世界》演員許南俊的東京粉絲見面會將於12月19日星期六在衛星劇場首次在電視上獨家播出！"
+      "saleStatus": "expired"
     },
     {
       "id": "hk-6146daac78c7",
@@ -1724,8 +1720,7 @@
       "source": "한국가요예술방송원",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vRzVqZzUzY1JyT1A1M1lsU0x1M0VRUWFtaHd4cWYyeEJhdEZ0U1ctTU5FTmxMTzJMU0k0bnN6VHdFS19RaGh2NDF6aFlla3JIWkw5WUtYRmozX1RxYWctVG51SQ?oc=5",
       "publishedAt": "2026-12-17T01:34:03.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "明年一月在首爾舉辦安可演唱會…國內粉絲俱樂部今天晚上8點預售"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-b5ede0ec0410",
@@ -1739,8 +1734,7 @@
       "source": "MHN스포츠",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwUjhMUWZTTWxleGZjdU9SZDJzV29OLWNwNW82SGwyTWtwZC1tUUd5S2dtTk02aFFxSkszT1hmLVpOdXdNYUF0NVhDV1pGQ1EwTDFzMk9sVFN6MU1pZ3JVdVc2dw?oc=5",
       "publishedAt": "2026-12-17T00:03:51.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "洪智潤出道後首支單曲《Float Your Fortune》將於1月30日舉行...門票今日（17日）開放"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-727c85e58d68",
@@ -1796,8 +1790,7 @@
       "source": "뉴스플릭스",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSN0JseGdWcGZnanhMbWNfR0Z0RTV6aFQ3em5kU0hoajNUUmdVQkloRFZNeEhaVTVITUFwck5McHRQb2ZCMGJTODVLelpCcmZhd05xRk9sQXV1MkY0SnoxSWo5TXlyZXR3SmZVVQ?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "太妍首爾個人演唱會「F.L.Y.」增設座位…14日開始預售"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-5b8763adecdd",
@@ -1811,23 +1804,7 @@
       "source": "톱스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9qVl9CODFhX1Q2ODlTT3VJckpzTS00WkFyejAwRWpEUmRsbmlQY3BQcmhuY0NFTXVGUFVhcTZxaHFiOUJWckhWdVFfdWhBcFJmelRoRTU1V1cwUXJEQ05TV0ZxYUhsdlkwdVBrcERvVWpWQQ?oc=5",
       "publishedAt": "2026-12-14T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Day6 今日（14日）追加演唱會門票"
-    },
-    {
-      "id": "kr-de7fc6e61f75",
-      "region": "kr",
-      "lang": "ko",
-      "category": "news",
-      "venue": "",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "리센느 첫 단독 콘서트, 5분 만에 3회 전석 매진…대전·광주·부산 공연 추가",
-      "source": "키즈맘",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9penNFbTRSVVQxZHJ6ZS10cDZXbXpiU0g2c2E5Xy1zTlZPU0VqeWJ4NnhyWkMzenNNN0p3TGVnVjJJOXhrbE9vOTVJdGxpLW5XLUpLbEpPOGk1RGY5em5vMzc2NDd5ZmRF?oc=5",
-      "publishedAt": "2026-12-14T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Resene首場個人演唱會，3場演唱會5分鐘全數售罄…大田、光州、釜山追加演出"
+      "saleStatus": "expired"
     },
     {
       "id": "hk-971bd17c7036",
@@ -1855,8 +1832,7 @@
       "source": "PR TIMES",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16NGY1VWJnTlhGMmhLOE5pTHltZUtMN2RFRlNMWHV5NTRmeTRBZGdsbUNGUmhmdWNoWi1aUUQ3UFlxZS1JM2NZNFMzNGM4ZDlIWlJFY2dFeFhIS0xUZURvcnJyTTVTaGhQdFhj?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "憑藉“未來武道館前排門票”而備受關注的萬眾矚目的偶像組合“春劍仁愛-SHUNREN-”將舉辦期待已久的第一次單人演唱會！"
+      "saleStatus": "expired"
     },
     {
       "id": "jp-2903f0bd79ee",
@@ -1870,8 +1846,7 @@
       "source": "ナタリー",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBPaFk2WXd1QkRjc3VuNTZWQnhnOTRKdHZIYXZwOEJ0a0EyMmFKcjlyR3hPOW52MmpZenNURGdncjJIb213YVpHVlQ0Uno?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Jungle Smile首秀30週年現場演出，門票售完決定加場"
+      "saleStatus": "expired"
     },
     {
       "id": "jp-8ea113ed9e87",
@@ -1885,8 +1860,7 @@
       "source": "Mikiki by TOWER RECORDS",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE80UFVCMlVIQ3ZMZzl3SVdoZ3ZwaUZhOG51ODBmc3RpMnUzd280UEcyTWdDSXFtTVFfLW1tR2xGZ0h4cDJCR0NDaGsydHNla3pCZ2c?oc=5",
       "publishedAt": "2026-12-11T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "Kroi和BREIMEN將出現在Tower Records Live Series <UNFRAMED>東京公演中！早期門票預購已經開始！"
+      "saleStatus": "expired"
     },
     {
       "id": "kr-ecce0c5bb32e",
@@ -1900,21 +1874,6 @@
       "source": "유스연합",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zbXI3dHVlQ3FtbnpGUjBuZ1I2cjM5RUhGWTY4UVdBM1JxSGh5cWh2eVNmVTY4ZFVKcmg0SC1ZNU9NWTM4MnhXejdzd2pyMWFHWkRJ?oc=5",
       "publishedAt": "2026-12-10T19:09:53.000Z",
-      "saleStatus": "expired",
-      "titleZh": "張敏鎬釜山演唱會，10日晚上8點開票...1月30日-31日 KBS 釜山Hall"
-    },
-    {
-      "id": "hk-eb8586696c27",
-      "region": "hk",
-      "lang": "zh",
-      "category": "ticket",
-      "venue": "紅館",
-      "eventDate": "",
-      "eventDateLabel": "",
-      "title": "林子祥葉蒨文演唱會2027香港｜紅館開4場門票$680起+連結+座位表",
-      "source": "香港01",
-      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPa19JQkRLcEF3U2YwazIyNy1odzNEamN3X1lmNFdFOVZUZEJHVWxVVThOLTBocEJESWhmQ3dHMkJoZDZJQzZyUjdYZ2lBZHZhVmYtcnp2Q0lPVk0zRUY2b0M0VDZiQmprSno1RkoxSnpmUTR6cXlhaFl3ZVRfU0pXYWJzWl9DMlBLaWpVN2NsTHhlNnVxcHFrQzhtRFNYUHFyNXZlcWdxQWpOSGVGbk5JRVhtMlFiRkpobXJVQjVSMVRmMlZ5VkF2Ym5hbG1WUEVWOTBWR2NPV1BXNXNYdjY2dlpHUDFreHpqbkFPZXZaSUNTai16WmRrSXBSWkd4amZDMlU3WGJtZkE5MURVbWp5ZV9jUnlPTnZWTVhNNEJtUXlvTndnbEpMRWFtNnY4SThaVnFvY0JoTG5jN0ppclpvZkNsaVNKaVdMa2FfQkFPRHpnczFEaFR0R2swNmVQTGtrckNXSUd5V0VZXzE4VFA5cHZoR3Z1c1JIVUNjclNTajZjYUZnVVk0Q2k1TWMwQQ?oc=5",
-      "publishedAt": "2026-12-10T08:00:00.000Z",
       "saleStatus": "expired"
     },
     {
@@ -1943,8 +1902,7 @@
       "source": "autosport web",
       "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsT3E5dXJoWUhyR042cnp1WmRWYXpfbmdJVXhTZVVzOTB4aC1OUmFuZkJyb25nbXRqLU5oX0RiSmRTMVJoZWVF?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "2027年季前粉絲活動「F1 Live Milan」的門票將於12月10日開始販售。所有車手及代表參加"
+      "saleStatus": "expired"
     },
     {
       "id": "kr-9b4cb52f798c",
@@ -1958,8 +1916,7 @@
       "source": "톱스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBlZDAtZ2x1WXpucnNHM1hzUDJZVUJ6OXo5eVBEbGZOZnR6Vzl4UWYtdTRPekd1c2RhemVPeU4tSUVGOG83RWpMUHZ5eHAyNENGZlpsZlNkV1ZkT0FKOTk3WkRSemtfTlZPSzdob3lteF84UQ?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "【明星聚焦】Resene，復出後首場個人演唱會…今日預售 |記者 李秀賢"
+      "saleStatus": "expired"
     },
     {
       "id": "kr-bdcd0981bb17",
@@ -1973,8 +1930,7 @@
       "source": "브레이크뉴스",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lU3JaUnJQUkYxa1hDbENOSEJKVDFoVHVyU1dabXVjY19ITjVjR05VUUtNbnZNYms1el83TWJNZ1M2R29MVDR0Tg?oc=5",
       "publishedAt": "2026-12-10T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "「勝利女神：耐吉」第三場管弦樂音樂會舉行…15日開票"
+      "saleStatus": "expired"
     },
     {
       "id": "hk-c8657ec1ba1f",
@@ -2002,8 +1958,7 @@
       "source": "스포츠경향",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05MXVYNDk4LU56VjY1eHVwalFPV0UtS0pORUpzUTlYamhzLVNaem85WnJwTFM4SVdxXzJwM3ZGRnpiQTJWNXNYSnpsbWs1TzVkUkYxLVdxSDdSNHBKV2fSAWNBVV95cUxPbGZqazJVWVRUWlI1TndtVzh0aWNqM2FsckQ1eGlZTnFyTnZRdkltUWx3YnotYmN3SjdUOEFwcDdKR0dOMXIxaEJCb1d0U0QwWFlwanNJa0V0X2RTdUJPbTlzNDQ?oc=5",
       "publishedAt": "2026-12-08T08:00:00.000Z",
-      "saleStatus": "expired",
-      "titleZh": "卞佑錫，普通票瞬間售空…粉絲俱樂部全買了"
+      "saleStatus": "expired"
     },
     {
       "id": "kr-3d6ed6ec7b56",
@@ -2017,8 +1972,7 @@
       "source": "유스연합",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5OWk01bEtTSkZjRWtoOEFkMmljUjM2NUhYQlQ2LUtlVWliR1pVa010dGlBYlM0V1k0c3UzLW9Wd3JqeEx0eUJlM0NkTUp1MDJLajBZ?oc=5",
       "publishedAt": "2026-12-02T07:29:25.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "李俊浩粉絲演唱會『暮光之城』將於明年1月舉辦為期3天…門票連結獨家發售"
+      "saleStatus": "upcoming"
     },
     {
       "id": "kr-54d89a56f0c1",
@@ -2032,8 +1986,7 @@
       "source": "톱스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VMy1hSE9PdTA0QTc4cUFONFVlYkxwRktLZ20yNWRPMTZ2MC11b3hSbVFnMkN4cGVSRTQ1T3VxY0F3WmhrUDc3V0tQNFZBWkM2RDdYUUlJZndhRkxScGx1b1I3M3g2UUNNR0Ztai1yZFFvdw?oc=5",
       "publishedAt": "2026-11-27T08:00:00.000Z",
-      "saleStatus": "upcoming",
-      "titleZh": "陳海成、安成勳將於2027年1月9日在釜山舉辦演唱會「Two Man Show」...12月2日下午2點開放售票"
+      "saleStatus": "upcoming"
     }
   ]
 }
