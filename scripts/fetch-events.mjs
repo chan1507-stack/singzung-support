@@ -326,36 +326,176 @@ async function fetchWithRetry(url, tries = 2) {
   return '';
 }
 
-async function translateSingle(text, sl) {
-  const u = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=zh-TW&dt=t&q=${encodeURIComponent(text)}`;
-  const res = await fetch(u, {
-    headers: { 'User-Agent': 'Mozilla/5.0' },
-    signal: AbortSignal.timeout(8000)
+function loadExistingTranslationCache() {
+  const cache = new Map();
+  const candidates = [
+    path.join(root, 'data', 'events.json'),
+    path.join(root, 'support-site', 'data', 'events.json')
+  ];
+  for (const p of candidates) {
+    try {
+      if (!fs.existsSync(p)) continue;
+      const prev = JSON.parse(fs.readFileSync(p, 'utf8'));
+      for (const it of (prev.items || [])) {
+        if (it && it.title && it.titleZh && it.titleZh !== it.title) {
+          cache.set(it.title, it.titleZh);
+        }
+      }
+    } catch (_) {}
+  }
+  return cache;
+}
+
+async function translateBatchClients5(texts, sl) {
+  const params = new URLSearchParams();
+  for (const t of texts) params.append('q', t);
+  const res = await fetch(`https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=${sl}&tl=zh-TW`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+      'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+    },
+    body: params,
+    signal: AbortSignal.timeout(12000)
   });
-  if (!res.ok) return '';
+  if (!res.ok) throw new Error(`clients5 HTTP ${res.status}`);
   const data = await res.json();
-  if (!Array.isArray(data) || !Array.isArray(data[0])) return '';
-  return data[0].map((part) => part[0] || '').join('').trim();
+  if (!Array.isArray(data) || data.length !== texts.length) {
+    throw new Error(`clients5 length mismatch (${Array.isArray(data) ? data.length : 'non-array'} vs ${texts.length})`);
+  }
+  return data.map((entry) => (Array.isArray(entry) ? String(entry[0] || '') : String(entry || '')).trim());
+}
+
+async function translateBatchGtx(texts, sl) {
+  const sanitized = texts.map((t) => t.replace(/[\r\n]+/g, ' ').trim());
+  const res = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=zh-TW&dt=t`, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+      'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36'
+    },
+    body: new URLSearchParams({ q: sanitized.join('\n') }),
+    signal: AbortSignal.timeout(12000)
+  });
+  if (!res.ok) throw new Error(`gtx HTTP ${res.status}`);
+  const data = await res.json();
+  if (!Array.isArray(data) || !Array.isArray(data[0])) throw new Error('gtx bad payload');
+  const joined = data[0].map((part) => part[0] || '').join('');
+  const lines = joined.split(/\r?\n/).map((s) => s.trim()).filter(Boolean);
+  if (lines.length !== texts.length) throw new Error(`gtx line mismatch (${lines.length} vs ${texts.length})`);
+  return lines;
+}
+
+async function translateSingleFallback(text, sl) {
+  // Try clients5 single -> gtx single -> lingva proxies
+  const attempts = [
+    async () => {
+      const r = await translateBatchClients5([text], sl);
+      return r[0] || '';
+    },
+    async () => {
+      const u = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=${sl}&tl=zh-TW&dt=t&q=${encodeURIComponent(text)}`;
+      const res = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(8000) });
+      if (!res.ok) return '';
+      const data = await res.json();
+      if (!Array.isArray(data) || !Array.isArray(data[0])) return '';
+      return data[0].map((part) => part[0] || '').join('').trim();
+    },
+    async () => {
+      for (const host of ['https://lingva.ml', 'https://lingva.lunar.icu']) {
+        try {
+          const res = await fetch(`${host}/api/v1/${sl}/zh_HANT/${encodeURIComponent(text)}`, { signal: AbortSignal.timeout(7000) });
+          if (res.ok) {
+            const j = await res.json();
+            if (j && j.translation) return String(j.translation).trim();
+          }
+        } catch (_) {}
+      }
+      return '';
+    }
+  ];
+  for (const fn of attempts) {
+    try {
+      const out = await fn();
+      if (out) return out;
+    } catch (_) {}
+  }
+  return '';
 }
 
 async function translateForeignItems(items) {
-  const queue = items.filter((it) => (it.lang === 'ja' || it.lang === 'ko') && !it.titleZh);
-  let translated = 0;
-  let cursor = 0;
-  const workers = Array.from({ length: 6 }, async () => {
-    while (cursor < queue.length) {
-      const item = queue[cursor++];
-      try {
-        const zh = await translateSingle(item.title, item.lang);
-        if (zh) {
-          item.titleZh = zh;
-          translated += 1;
-        }
-      } catch (_) {}
+  const cache = loadExistingTranslationCache();
+  const foreign = items.filter((it) => it.lang === 'ja' || it.lang === 'ko');
+  const stats = { cache: 0, clients5: 0, gtx: 0, single: 0 };
+
+  // Layer 0: reuse cached translations
+  const todo = [];
+  for (const it of foreign) {
+    if (it.titleZh && it.titleZh !== it.title) continue;
+    const cached = cache.get(it.title);
+    if (cached) {
+      it.titleZh = cached;
+      stats.cache += 1;
+    } else {
+      todo.push(it);
     }
-  });
-  await Promise.all(workers);
-  console.log(`[fetch-events] Auto-translated ${translated}/${queue.length} JP/KR headlines -> 繁體中文`);
+  }
+
+  // Group remaining by language and translate in polite batches of 10
+  for (const sl of ['ja', 'ko']) {
+    const group = todo.filter((it) => it.lang === sl);
+    for (let i = 0; i < group.length; i += 10) {
+      const chunk = group.slice(i, i + 10);
+      const texts = chunk.map((it) => it.title);
+      if (i > 0) await sleep(1400);
+
+      let ok = false;
+      // Layer 1: clients5 native multi-q batch
+      try {
+        const res = await translateBatchClients5(texts, sl);
+        res.forEach((zh, idx) => {
+          if (zh) {
+            chunk[idx].titleZh = zh;
+            stats.clients5 += 1;
+          }
+        });
+        ok = true;
+      } catch (err1) {
+        console.warn(`[fetch-events] clients5 batch (${sl}) fallback:`, err1.message);
+      }
+
+      // Layer 2: gtx newline batch
+      if (!ok) {
+        await sleep(1200);
+        try {
+          const res = await translateBatchGtx(texts, sl);
+          res.forEach((zh, idx) => {
+            if (zh) {
+              chunk[idx].titleZh = zh;
+              stats.gtx += 1;
+            }
+          });
+          ok = true;
+        } catch (err2) {
+          console.warn(`[fetch-events] gtx batch (${sl}) fallback:`, err2.message);
+        }
+      }
+
+      // Layer 3: polite single-item fallback for any still-untranslated items
+      for (const it of chunk) {
+        if (it.titleZh) continue;
+        await sleep(500);
+        const zh = await translateSingleFallback(it.title, sl);
+        if (zh) {
+          it.titleZh = zh;
+          stats.single += 1;
+        }
+      }
+    }
+  }
+
+  const totalTranslated = foreign.filter((it) => Boolean(it.titleZh)).length;
+  console.log(`[fetch-events] Auto-translated ${totalTranslated}/${foreign.length} JP/KR headlines -> 繁體中文`, JSON.stringify(stats));
 }
 
 async function run() {
@@ -425,10 +565,10 @@ async function run() {
     items: deduped
   };
 
-  const targets = [
-    path.join(root, 'data', 'events.json'),
-    path.join(root, 'support-site', 'data', 'events.json')
-  ];
+  const targets = [path.join(root, 'data', 'events.json')];
+  if (fs.existsSync(path.join(root, 'support-site'))) {
+    targets.push(path.join(root, 'support-site', 'data', 'events.json'));
+  }
   for (const target of targets) {
     fs.mkdirSync(path.dirname(target), { recursive: true });
     fs.writeFileSync(target, JSON.stringify(payload, null, 2) + '\n', 'utf8');
