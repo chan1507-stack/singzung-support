@@ -166,11 +166,22 @@ function extractDateHint(title, pubTs) {
   const pubY = pub.getFullYear();
   const pubM = pub.getMonth() + 1;
 
-  // 1. Prefer dates right next to sale keywords ("12/25開賣", "12.22終極公售", "1/9啟售", "至12月22日")
+  // 0. Explicit 4-digit year + month/day (e.g. "2027年4月21日" or "2027/04/21")
+  const explicitYearMatch = title.match(/(202[5-9])\s*[年\/\.]\s*(1[0-2]|[1-9])\s*[月\/\.]\s*([12]\d|3[01]|[1-9])(?:\s*[至\-–~、]\s*(?:[12]\d|3[01]|[1-9]))?\s*日?/);
+  if (explicitYearMatch) {
+    const year = Number(explicitYearMatch[1]);
+    const month = Number(explicitYearMatch[2]);
+    const day = Number(explicitYearMatch[3]);
+    if (month >= 1 && month <= 12 && day >= 1 && day <= 31) {
+      return { eventDate: `${year}-${pad2(month)}-${pad2(day)}`, eventDateLabel: `${month}/${day}` };
+    }
+  }
+
+  // 1. Prefer dates right next to sale keywords ("12/25開賣", "12.22終極公售", "1/9啟售", "12月11日公開發售")
   const saleFocused = title.match(/(?:至|於)?(1[0-2]|[1-9])(?:\s*[\/\.月]\s*)([12]\d|3[01]|[1-9])(?:日)?(?=\s*(?:拓元|ibon|KKTIX|Cityline|URBTIX|全面|正式|終極|會員|優先|公售|公開|開賣|開搶|啟售|預售|搶飛|搶票))/);
   const patterns = [
     saleFocused ? null : /(?:^|[^\d])(1[0-2]|[1-9])\s*[\/\.]\s*([12]\d|3[01]|[1-9])(?:[^\d]|$)/,
-    /(1[0-2]|[1-9])\s*月\s*([12]\d|3[01]|[1-9])\s*日/,
+    /(1[0-2]|[1-9])\s*月\s*([12]\d|3[01]|[1-9])(?:\s*[至\-–~、]\s*(?:[12]\d|3[01]|[1-9]))?\s*日/,
     /(1[0-2]|[1-9])\s*월\s*([12]\d|3[01]|[1-9])\s*일/
   ].filter(Boolean);
 
@@ -186,14 +197,17 @@ function extractDateHint(title, pubTs) {
     const month = Number(match[1]);
     const day = Number(match[2]);
     if (month >= 1 && month <= 12 && day >= 1 && day <= 31) {
-      // Cross-year smart inference:
-      // Same month or next month in same year stays pubY (e.g. Dec 2026 -> 12/25 is 2026-12-25 even if show is 2027)
-      // Earlier months (e.g. Jan-Aug when pubM is Nov/Dec) roll over to pubY + 1
+      // Universal cross-year inference anchored to article publish date:
+      // - Within past 45 days in pubY (e.g. Dec 27 article mentioning Dec 11 public sale) stays pubY (never rolls +348 days!)
+      // - Earlier than -45 days in pubY (e.g. Dec 27 article mentioning Jan 9 / Apr 21) rolls to pubY + 1
+      // - More than +300 days ahead in pubY (e.g. Jan 5 article mentioning Dec 28) rolls back to pubY - 1
+      const dSame = new Date(pubY, month - 1, day);
+      const diffSameDays = (dSame.getTime() - pub.getTime()) / 86400000;
       let year = pubY;
-      if (month < pubM - 1) {
+      if (diffSameDays < -45) {
         year = pubY + 1;
-      } else if (month === pubM && day < pub.getDate() - 10 && title.includes(String(pubY + 1))) {
-        year = pubY + 1;
+      } else if (diffSameDays > 300) {
+        year = pubY - 1;
       }
       return {
         eventDate: `${year}-${pad2(month)}-${pad2(day)}`,
@@ -279,7 +293,7 @@ function parseRss(xml, meta) {
 
     if (NOISE_PATTERNS.some((re) => re.test(title))) continue;
     if (!MUST_MATCH_EVENT.test(title)) continue;
-    if (meta.hkStrict && /高雄|台北|臺北|小巨蛋|大巨蛋|拓元|廣州|深圳|上海|北京/i.test(title) && !/香港|紅館|啟德|亞博|澳門/i.test(title)) {
+    if (meta.hkStrict && /高雄|台北|臺北|小巨蛋|大巨蛋|拓元|廣州|深圳|上海|北京|江門|佛山|肇慶|珠海|東莞|中山|惠州|成都|重慶|杭州|武漢|南京|廈門|長沙|西安|蘇州/i.test(title) && !/香港|紅館|啟德|亞博|澳門/i.test(title)) {
       continue;
     }
 
