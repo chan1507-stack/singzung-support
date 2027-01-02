@@ -322,22 +322,61 @@ function parseRss(xml, meta) {
   return items;
 }
 
-async function fetchWithRetry(url, tries = 2) {
+async function fetchWithRetry(url, tries = 3) {
+  let lastErr = null;
   for (let i = 0; i < tries; i++) {
-    const res = await fetch(url, {
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15'
-      },
-      signal: AbortSignal.timeout(10000)
-    });
-    if (res.ok) return await res.text();
-    if (res.status === 429 && i + 1 < tries) {
-      await sleep(2800);
-      continue;
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15',
+          'Accept': 'application/rss+xml, application/xml;q=0.9, text/xml;q=0.8, */*;q=0.5',
+          'Accept-Language': 'zh-HK,zh-TW;q=0.9,en-US;q=0.8,en;q=0.7'
+        },
+        signal: AbortSignal.timeout(12000)
+      });
+      if (res.ok) return await res.text();
+      lastErr = new Error(`HTTP ${res.status}`);
+      if ([429, 500, 502, 503, 504].includes(res.status) && i + 1 < tries) {
+        const waitMs = (i + 1) * 3200;
+        await sleep(waitMs);
+        continue;
+      }
+      throw lastErr;
+    } catch (err) {
+      lastErr = err;
+      if (i + 1 < tries) {
+        const waitMs = (i + 1) * 3200;
+        await sleep(waitMs);
+        continue;
+      }
+      throw lastErr;
     }
-    throw new Error(`HTTP ${res.status}`);
   }
   return '';
+}
+
+function loadPreviousFeedItems() {
+  const candidates = [
+    path.join(root, 'data', 'events.json'),
+    path.join(root, 'support-site', 'data', 'events.json')
+  ];
+  for (const p of candidates) {
+    try {
+      if (!fs.existsSync(p)) continue;
+      const prev = JSON.parse(fs.readFileSync(p, 'utf8'));
+      if (Array.isArray(prev.items) && prev.items.length > 0) {
+        return prev.items.map((it) => {
+          const ts = Date.parse(it.publishedAt) || Date.now();
+          const hydrated = { ...it, ts };
+          if (hydrated.category === 'ticket') {
+            hydrated.saleStatus = computeSaleStatus(hydrated);
+          }
+          return hydrated;
+        });
+      }
+    } catch (_) {}
+  }
+  return [];
 }
 
 function loadExistingTranslationCache() {
@@ -513,14 +552,17 @@ async function translateForeignItems(items) {
 }
 
 async function run() {
+  const prevItems = loadPreviousFeedItems();
   const all = [];
+  let sourceSuccessCount = 0;
   for (let idx = 0; idx < SOURCES.length; idx++) {
     const s = SOURCES[idx];
-    if (idx > 0) await sleep(1600);
+    if (idx > 0) await sleep(2200);
     try {
       const xml = await fetchWithRetry(s.url);
       const parsed = parseRss(xml, s);
       console.log(`[fetch-events] ${s.region}/${s.hintCat}/${s.lang}: ${parsed.length} items`);
+      if (parsed.length > 0) sourceSuccessCount += 1;
       all.push(...parsed);
     } catch (err) {
       console.warn(`[fetch-events] Error for ${s.region}/${s.hintCat}/${s.lang}:`, err.message);
@@ -544,30 +586,68 @@ async function run() {
     kr: { ticketUpcoming: 0, ticketExpired: 0, event: 0, news: 0 }
   };
 
-  for (const item of all) {
+  function tryAccept(item) {
     const r = item.region;
     const c = item.category;
     const bucket = counts[r];
-    if (!bucket) continue;
+    if (!bucket) return false;
 
     if (c === 'ticket') {
       const key = item.saleStatus === 'expired' ? 'ticketExpired' : 'ticketUpcoming';
       const cap = key === 'ticketUpcoming' ? 12 : 4;
-      if (bucket[key] >= cap) continue;
-      if (acceptedByRegion[r].some((ex) => isTooSimilar(ex.title, item.title))) continue;
+      if (bucket[key] >= cap) return false;
+      if (acceptedByRegion[r].some((ex) => isTooSimilar(ex.title, item.title))) return false;
       acceptedByRegion[r].push(item);
       bucket[key] += 1;
-    } else {
-      if (bucket[c] >= 10) continue;
-      if (acceptedByRegion[r].some((ex) => isTooSimilar(ex.title, item.title))) continue;
-      acceptedByRegion[r].push(item);
-      bucket[c] += 1;
+      return true;
+    }
+    if (bucket[c] >= 10) return false;
+    if (acceptedByRegion[r].some((ex) => isTooSimilar(ex.title, item.title))) return false;
+    acceptedByRegion[r].push(item);
+    bucket[c] += 1;
+    return true;
+  }
+
+  for (const item of all) {
+    tryAccept(item);
+  }
+
+  // Anti-wipe per-bucket retention: if any (region, category) got 0 fresh items (e.g. Google News HTTP 503),
+  // preserve healthy items from the previous events.json so live users NEVER see an empty feed.
+  if (prevItems.length > 0) {
+    const prevSorted = [...prevItems].sort((a, b) => {
+      if (a.category === 'ticket' && b.category === 'ticket' && a.saleStatus !== b.saleStatus) {
+        return a.saleStatus === 'upcoming' ? -1 : 1;
+      }
+      return b.ts - a.ts;
+    });
+
+    const emptyBuckets = new Set();
+    for (const r of ['hk', 'tw', 'jp', 'kr']) {
+      if (counts[r].ticketUpcoming + counts[r].ticketExpired === 0) emptyBuckets.add(`${r}/ticket`);
+      if (counts[r].event === 0) emptyBuckets.add(`${r}/event`);
+      if (counts[r].news === 0) emptyBuckets.add(`${r}/news`);
+    }
+
+    if (emptyBuckets.size > 0) {
+      let retained = 0;
+      for (const oldItem of prevSorted) {
+        if (!emptyBuckets.has(`${oldItem.region}/${oldItem.category}`)) continue;
+        if (tryAccept(oldItem)) retained += 1;
+      }
+      console.warn(`[fetch-events] Retained ${retained} cached items for empty buckets: ${[...emptyBuckets].join(', ')}`);
     }
   }
 
   const deduped = [...acceptedByRegion.hk, ...acceptedByRegion.tw, ...acceptedByRegion.jp, ...acceptedByRegion.kr]
     .sort((a, b) => b.ts - a.ts)
     .map(({ ts, ...clean }) => clean);
+
+  // Final safety guard: never overwrite a healthy feed with a near-empty feed during widespread upstream outage
+  if (prevItems.length >= 25 && deduped.length < Math.floor(prevItems.length * 0.4) && sourceSuccessCount <= 2) {
+    console.warn(`[fetch-events] Upstream outage guard triggered (${deduped.length} vs previous ${prevItems.length}); aborting write to preserve existing events.json.`);
+    return;
+  }
 
   // Translate all JP & KR headlines into Traditional Chinese statically (0ms on user device)
   await translateForeignItems(deduped);
